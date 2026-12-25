@@ -56,32 +56,6 @@ ollama serve
 dotnet run
 ```
 
----
-
-## 4. Useful Windows Troubleshooting Commands
-
-* **Stop Ollama completely:**
-  ```cmd
-  taskkill /F /IM ollama*
-  ```
-* **Force-free port `11434` if already in use:**
-  ```cmd
-  for /f "tokens=5" %a in ('netstat -ano ^| findstr :11434') do taskkill /F /PID %a
-  ```
-
----
-
-## 5. Push to a New GitHub Repository
-
-```bash
-dotnet new gitignore
-git init
-git add .
-git commit -m "Initial commit: Local .NET RAG chatbot with Ollama and ChromaDB"
-git branch -M main
-git remote add origin https://github.com
-git push -u origin main
-```
 
 ---
 
